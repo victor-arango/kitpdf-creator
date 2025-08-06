@@ -1,9 +1,7 @@
-#!/usr/bin/env node
-
-const fs = require('fs-extra');
-const path = require('path');
-const inquirer = require('inquirer');
-const chalk = require('chalk');
+import fs from 'fs-extra';
+import path from 'path';
+import inquirer from 'inquirer';
+import chalk from 'chalk';
 
 console.log(chalk.cyan('\nConfigurador de PDF Generator\n'));
 
@@ -37,7 +35,7 @@ inquirer.prompt([
     const pkg = require(packagePath);
     
     if (!pkg.scripts) pkg.scripts = {};
-    pkg.scripts.server = "node api/cli-generator.js";
+    pkg.scripts.server = "node api/cli-generator.ts";
     
     fs.writeFileSync(
       packagePath,
