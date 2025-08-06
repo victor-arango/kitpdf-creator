@@ -38,7 +38,7 @@ npx kitpdf-creator
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/victorarango/kitpdf-creator.git
+git clone https://github.com/victor-arango/kitpdf-creator
 cd kitpdf-creator
 
 # Instalar dependencias
@@ -417,7 +417,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 **Victor Arango Dev**
 
-- GitHub: [@victorarango](https://github.com/victorarango)
+- GitHub: [@Victor Arango | Dev ](https://github.com/victor-arango)
 - Email: victorarangoquiroz@gmail.com
 
 ## 🙏 Agradecimientos
